@@ -1,9 +1,5 @@
 # Mid-sagittal plane:
-<p align="center">
-  <img src="./figs/Probe-assembly-sagittal.jpg" width="350">
-</p>
+![](https://github.com/WeirongChen/Open_Ultrasound_Probe_Stabilizer/blob/main/figs/Probe-assembly-sagittal.jpg)
 
 # Coronal plane:
-<p align="center">
-  <img src="./figs/Probe-assembly-Coronal.jpg" width="350">
-</p>
+![](https://github.com/WeirongChen/Open_Ultrasound_Probe_Stabilizer/blob/main/figs/Probe-assembly-coronal.jpg)
